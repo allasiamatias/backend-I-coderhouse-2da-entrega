@@ -1,0 +1,27 @@
+{
+  "name": "backend-i-coderhouse-2da-entrega",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/allasiamatias/backend-I-coderhouse-2da-entrega.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/allasiamatias/backend-I-coderhouse-2da-entrega/issues"
+  },
+  "homepage": "https://github.com/allasiamatias/backend-I-coderhouse-2da-entrega#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.3",
+    "nodemon": "^3.1.11",
+    "socket.io": "^4.8.3"
+  }
+}

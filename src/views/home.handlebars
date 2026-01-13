@@ -1,0 +1,18 @@
+<h1>Listado de Productos</h1>
+
+<div class="products-container">
+    {{#if products.length}}
+        {{#each products}}
+            <div style="border: 1px solid #000; margin: 10px; padding: 10px;">
+                <h3>{{this.title}}</h3>
+                <p><strong>Descripción:</strong> {{this.description}}</p>
+                <p><strong>Precio:</strong> ${{this.price}}</p>
+                <p><strong>Categoría:</strong> {{this.category}}</p>
+                <p><strong>Stock:</strong> {{this.stock}}</p>
+                <small>ID: {{this.id}}</small>
+            </div>
+        {{/each}}
+    {{else}}
+        <p>No hay productos registrados en el archivo JSON.</p>
+    {{/if}}
+</div>
